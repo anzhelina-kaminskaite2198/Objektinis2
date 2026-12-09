@@ -17,10 +17,9 @@ Zmogus::Zmogus(Zmogus&& o) noexcept:
      pavarde_(move(o.pavarde_)) {}
 
 Zmogus& Zmogus::operator=(const Zmogus& o) {
-    if (this != &o) {
-        vardas_ = o.vardas_;
-        pavarde_ = o.pavarde_;
-    }
+    if(&o == this) return *this;
+    vardas_ = o.vardas_;
+    pavarde_ = o.pavarde_;
     return *this;
 }
 
@@ -61,16 +60,21 @@ Studentas::Studentas(Studentas&& o) noexcept:
     namuDarbai_(move(o.namuDarbai_)), 
     egzaminas_(o.egzaminas_),
     galutinisVid_(o.galutinisVid_), 
-    galutinisMed_(o.galutinisMed_) {}
+    galutinisMed_(o.galutinisMed_) {
+        o.egzaminas_ =0;
+        o.galutinisMed_ = 0;
+        o.galutinisVid_ = 0;
+    
+    }
 
 Studentas& Studentas::operator=(const Studentas& o) {
-    if (this != &o) {
-        Zmogus::operator=(o);
-        namuDarbai_ = o.namuDarbai_;
-        egzaminas_ = o.egzaminas_;
-        galutinisVid_ = o.galutinisVid_;
-        galutinisMed_ = o.galutinisMed_;
-    }
+    if (&o == this) return *this;
+    Zmogus::operator=(o);
+    namuDarbai_ = o.namuDarbai_;
+    egzaminas_ = o.egzaminas_;
+    galutinisVid_ = o.galutinisVid_;
+    galutinisMed_ = o.galutinisMed_;
+    
     return *this;
 }
 
@@ -81,6 +85,9 @@ Studentas& Studentas::operator=(Studentas&& o) noexcept {
         egzaminas_ = o.egzaminas_;
         galutinisVid_ = o.galutinisVid_;
         galutinisMed_ = o.galutinisMed_;
+        o.egzaminas_ =0;
+        o.galutinisMed_ = 0;
+        o.galutinisVid_ = 0;
     }
     return *this;
 }
