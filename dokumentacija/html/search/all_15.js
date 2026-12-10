@@ -1,15 +1,13 @@
 var searchData=
 [
-  ['setteriais_0',['- Klasė &lt;span class=&quot;tt&quot;&gt;NeteisingiDuomenys&lt;/span&gt; (blogi įrašai skaitant iš failo) yra atskira klasė su getteriais ir setteriais.',['../index.html#autotoc_md17',1,'']]],
-  ['skaičiavimo_20programa_1',['Studentų pažymių skaičiavimo programa',['../index.html',1,'']]],
-  ['skaitant_20iš_20failo_20yra_20atskira_20klasė_20su_20getteriais_20ir_20setteriais_2',['- Klasė &lt;span class=&quot;tt&quot;&gt;NeteisingiDuomenys&lt;/span&gt; (blogi įrašai skaitant iš failo) yra atskira klasė su getteriais ir setteriais.',['../index.html#autotoc_md17',1,'']]],
-  ['strategijas_20ir_20konteinerius_3',['v1.1 rezultatai pagal strategijas ir konteinerius',['../index.html#autotoc_md38',1,'']]],
-  ['strategijos_4',['Dalijimo strategijos',['../index.html#autotoc_md32',1,'']]],
-  ['struct_20v1_200_20ir_20class_20v1_201_20palyginimas_5',['struct (v1.0) ir class (v1.1) palyginimas',['../index.html#autotoc_md36',1,'']]],
-  ['studentų_20pažymių_20skaičiavimo_20programa_6',['Studentų pažymių skaičiavimo programa',['../index.html',1,'']]],
-  ['studentas_7',['Studentas',['../index.html#autotoc_md16',1,'Išvestinė klasė Studentas'],['../class_studentas.html',1,'Studentas']]],
-  ['studentas_20v1_205_8',['Klasių hierarchija: Zmogus ir Studentas (v1.5)',['../index.html#autotoc_md14',1,'']]],
-  ['studentas_2ecpp_9',['Studentas.cpp',['../_studentas_8cpp.html',1,'']]],
-  ['su_20cmake_20rekomenduojama_10',['Su CMake (rekomenduojama)',['../index.html#autotoc_md9',1,'']]],
-  ['su_20getteriais_20ir_20setteriais_11',['- Klasė &lt;span class=&quot;tt&quot;&gt;NeteisingiDuomenys&lt;/span&gt; (blogi įrašai skaitant iš failo) yra atskira klasė su getteriais ir setteriais.',['../index.html#autotoc_md17',1,'']]]
+  ['rd_0',['rd',['../_studentu_funkcijos_8h.html#a5e7d225ba5a0794a0473ca8ddc08aaa3',1,'StudentuFunkcijos.h']]],
+  ['readme_2emd_1',['README.md',['../_r_e_a_d_m_e_8md.html',1,'']]],
+  ['readvar_2',['readVar',['../class_studentas.html#aa4c06a82de8eb79b41dc3b0f379a96a3',1,'Studentas']]],
+  ['rekomenduojama_3',['Su CMake (rekomenduojama)',['../index.html#autotoc_md13',1,'']]],
+  ['releases_4',['Versijos (releases)',['../index.html#autotoc_md45',1,'']]],
+  ['rezultatai_20pagal_20strategijas_20ir_20konteinerius_5',['v1.1 rezultatai pagal strategijas ir konteinerius',['../index.html#autotoc_md42',1,'']]],
+  ['rikiotistudentus_6',['RikiotiStudentus',['../_studentu_funkcijos_8h.html#acf86c911b20bb544a21506401143e437',1,'StudentuFunkcijos.h']]],
+  ['rule_20of_20five_7',['Penkių metodų taisyklė (Rule of Five)',['../index.html#autotoc_md22',1,'']]],
+  ['ruleoffive_8',['RuleOfFive',['../_studentu_funkcijos_8h.html#a60aaf4e01a64941b1b51ebd9df567ccb',1,'StudentuFunkcijos.h']]],
+  ['rusiuotistudentus_9',['RusiuotiStudentus',['../_studentu_funkcijos_8h.html#ac392e346333188a63270adf623d79651',1,'StudentuFunkcijos.h']]]
 ];

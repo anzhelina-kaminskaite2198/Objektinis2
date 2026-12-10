@@ -26,22 +26,35 @@ var NAVTREE =
 [
   [ "Studentų Duomenų Apdorojimo Programa", "index.html", [
     [ "Studentų pažymių skaičiavimo programa", "index.html", "index" ],
-    [ "Classes", "annotated.html", [
-      [ "Class List", "annotated.html", "annotated_dup" ],
-      [ "Class Index", "classes.html", null ],
-      [ "Class Hierarchy", "hierarchy.html", "hierarchy" ]
+    [ "Klasės", "annotated.html", [
+      [ "Klasės", "annotated.html", "annotated_dup" ],
+      [ "Klasės Indeksas", "classes.html", null ],
+      [ "Klasių hierarchija", "hierarchy.html", "hierarchy" ],
+      [ "Klasių Nariai", "functions.html", [
+        [ "Visi", "functions.html", null ],
+        [ "Funkcijos", "functions_func.html", null ],
+        [ "Kintamieji", "functions_vars.html", null ],
+        [ "Susiję Funkcijos", "functions_rela.html", null ]
+      ] ]
     ] ],
-    [ "Files", "files.html", [
-      [ "File List", "files.html", "files_dup" ]
+    [ "Failai", "files.html", [
+      [ "Failai", "files.html", "files_dup" ],
+      [ "Failų Nariai", "globals.html", [
+        [ "Visi", "globals.html", null ],
+        [ "Funkcijos", "globals_func.html", null ],
+        [ "Kintamieji", "globals_vars.html", null ],
+        [ "Išvardinimai", "globals_enum.html", null ],
+        [ "Išvardinimų reikšmės", "globals_eval.html", null ]
+      ] ]
     ] ]
   ] ]
 ];
 
 var NAVTREEINDEX =
 [
-"_strukturos_8h_source.html"
+"_strukturos_8h.html"
 ];
 
 const SYNCONMSG = 'click to disable panel synchronization';
 const SYNCOFFMSG = 'click to enable panel synchronization';
-const LISTOFALLMEMBERS = 'List of all members';
+const LISTOFALLMEMBERS = 'Visų narių sąrašas';

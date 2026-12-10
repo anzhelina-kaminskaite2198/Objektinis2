@@ -1,9 +1,6 @@
 var searchData=
 [
-  ['failai_0',['failai',['../index.html#autotoc_md12',1,'Projekto failai'],['../index.html#autotoc_md27',1,'Testiniai failai']]],
-  ['failo_20formatas_1',['Duomenų failo formatas',['../index.html#autotoc_md30',1,'']]],
-  ['failo_20yra_20atskira_20klasė_20su_20getteriais_20ir_20setteriais_2',['- Klasė &lt;span class=&quot;tt&quot;&gt;NeteisingiDuomenys&lt;/span&gt; (blogi įrašai skaitant iš failo) yra atskira klasė su getteriais ir setteriais.',['../index.html#autotoc_md17',1,'']]],
-  ['five_3',['Penkių metodų taisyklė (Rule of Five)',['../index.html#autotoc_md18',1,'']]],
-  ['flag_20ų_20tyrimas_4',['Optimizavimo flag&apos;ų tyrimas',['../index.html#autotoc_md37',1,'']]],
-  ['formatas_5',['Duomenų failo formatas',['../index.html#autotoc_md30',1,'']]]
+  ['egz_0',['egz',['../class_studentas.html#a965aabf5e8ae3923787a2ffd54bad89a',1,'Studentas']]],
+  ['egzaminas_1',['egzaminas',['../class_studentas.html#a64d09da390e433eb68d7ca43e414d570',1,'Studentas']]],
+  ['egzaminas_5f_2',['egzaminas_',['../class_studentas.html#a0e702901c6ea7adf22a5a5a36ec2d07b',1,'Studentas']]]
 ];

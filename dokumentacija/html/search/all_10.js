@@ -1,8 +1,5 @@
 var searchData=
 [
-  ['main_2ecpp_0',['main.cpp',['../main_8cpp.html',1,'']]],
-  ['meniu_20punktas_206_1',['Demonstracija (meniu punktas 6)',['../index.html#autotoc_md20',1,'']]],
-  ['metodų_20aprašymas_2',['Metodų aprašymas',['../index.html#autotoc_md19',1,'']]],
-  ['metodų_20taisyklė_20rule_20of_20five_3',['Penkių metodų taisyklė (Rule of Five)',['../index.html#autotoc_md18',1,'']]],
-  ['metodika_4',['Metodika',['../index.html#autotoc_md35',1,'']]]
+  ['laikmatis_0',['Laikmatis',['../struct_laikmatis.html',1,'']]],
+  ['listas_1',['LISTAS',['../_studentu_funkcijos_8h.html#ac88b7e791fe6dae26ac8454e878f0218af11c139fbe6c3ec0989c39437d47e75d',1,'StudentuFunkcijos.h']]]
 ];

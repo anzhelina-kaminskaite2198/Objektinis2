@@ -1,5 +1,4 @@
 var searchData=
 [
-  ['zmogus_0',['Abstrakti klasė Zmogus',['../index.html#autotoc_md15',1,'']]],
-  ['zmogus_20ir_20studentas_20v1_205_1',['Klasių hierarchija: Zmogus ir Studentas (v1.5)',['../index.html#autotoc_md14',1,'']]]
+  ['yra_20atskira_20klasė_20su_20getteriais_20ir_20setteriais_0',['- Klasė &lt;span class=&quot;tt&quot;&gt;NeteisingiDuomenys&lt;/span&gt; (blogi įrašai skaitant iš failo) yra atskira klasė su getteriais ir setteriais.',['../index.html#autotoc_md21',1,'']]]
 ];
