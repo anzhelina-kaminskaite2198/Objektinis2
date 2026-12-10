@@ -1,7 +1,5 @@
 var class_studentas =
 [
-    [ "Studentas", "class_studentas.html#a82ab6d72c6f14dc7906352e0aeb8e45e", null ],
-    [ "~Studentas", "class_studentas.html#a63e449e0f51a0b14340d02ee71b4be23", null ],
     [ "Studentas", "class_studentas.html#a612f8161814a4e65af8b382aec21e4c8", null ],
     [ "Studentas", "class_studentas.html#ad03f446a7aa2dd8c2b20179be349f168", null ],
     [ "Studentas", "class_studentas.html#afd319e5d11b35f1573b2a9365951742a", null ],
@@ -14,7 +12,6 @@ var class_studentas =
     [ "operator=", "class_studentas.html#ac084b7c3191a20af187d977fb4aaa0cb", null ],
     [ "perskaiciuoti", "class_studentas.html#a92a1216c0ceccf097f30906fd81fff36", null ],
     [ "pridetiND", "class_studentas.html#a07dc23a0dcdc8d328d097524cab2fe73", null ],
-    [ "readVar", "class_studentas.html#aa4c06a82de8eb79b41dc3b0f379a96a3", null ],
     [ "setEgzaminas", "class_studentas.html#a57a7d3967f508eccf93778b8e53f7fed", null ],
     [ "setGalutinisMed", "class_studentas.html#a6610555774e779eec4c81eac05f75de0", null ],
     [ "setGalutinisVid", "class_studentas.html#ad3885ca11dbcdd619b9fc52447c8b3de", null ],
@@ -24,13 +21,8 @@ var class_studentas =
     [ "operator<<", "class_studentas.html#af368549c5b8778632ab9990d22d667de", null ],
     [ "operator>>", "class_studentas.html#afba902bc3d85c7c1c0101c2d62efb6c9", null ],
     [ "Vidurkis", "class_studentas.html#ad1f55e69ce54a26cf948610888730e17", null ],
-    [ "egz", "class_studentas.html#a965aabf5e8ae3923787a2ffd54bad89a", null ],
     [ "egzaminas_", "class_studentas.html#a0e702901c6ea7adf22a5a5a36ec2d07b", null ],
-    [ "galutinis", "class_studentas.html#a766bdebc50d4c51776618e2e4e9cef52", null ],
     [ "galutinisMed_", "class_studentas.html#a0557c235f77bc6e7858f62f184adcca9", null ],
     [ "galutinisVid_", "class_studentas.html#aa93a1141c0f9628a33b569a50a768ec5", null ],
-    [ "namuDarbai_", "class_studentas.html#ab212ceca052bd8b5b2ef12a4d4976f34", null ],
-    [ "nd", "class_studentas.html#a11cc116749873423e8c694ffd52129b7", null ],
-    [ "pavarde", "class_studentas.html#a01a3358175de9ce82badb080996cb987", null ],
-    [ "vardas", "class_studentas.html#aeb6761d70cfe64ac651b4e43dbf602d8", null ]
+    [ "namuDarbai_", "class_studentas.html#ab212ceca052bd8b5b2ef12a4d4976f34", null ]
 ];

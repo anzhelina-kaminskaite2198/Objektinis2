@@ -1,7 +1,6 @@
 var files_dup =
 [
     [ "main.cpp", "main_8cpp.html", "main_8cpp" ],
-    [ "practice.cpp", "practice_8cpp.html", "practice_8cpp" ],
     [ "Strukturos.h", "_strukturos_8h.html", "_strukturos_8h" ],
     [ "Studentas.cpp", "_studentas_8cpp.html", "_studentas_8cpp" ],
     [ "Studentas.h", "_studentas_8h.html", "_studentas_8h" ],

@@ -12,7 +12,7 @@ var searchData=
   ['v1_202_9',['v1 2',['../index.html#autotoc_md10',1,'Kas naujo v1.2'],['../index.html#autotoc_md52',1,'v1.2']]],
   ['v1_205_10',['v1 5',['../index.html#autotoc_md8',1,'Kas naujo v1.5'],['../index.html#autotoc_md18',1,'Klasių hierarchija: Zmogus ir Studentas (v1.5)'],['../index.html#autotoc_md53',1,'v1.5']]],
   ['v2_200_11',['v2 0',['../index.html#autotoc_md4',1,'Kas naujo v2.0'],['../index.html#autotoc_md54',1,'v2.0']]],
-  ['vardas_12',['vardas',['../class_studentas.html#aeb6761d70cfe64ac651b4e43dbf602d8',1,'Studentas::vardas'],['../class_neteisingi_duomenys.html#a1c3f16abb1ace7467aef5cb9e6b29f0f',1,'NeteisingiDuomenys::vardas()'],['../class_zmogus.html#a4ca6fc7a913a7d0724206f84ee3ec472',1,'Zmogus::vardas()']]],
+  ['vardas_12',['vardas',['../class_neteisingi_duomenys.html#a1c3f16abb1ace7467aef5cb9e6b29f0f',1,'NeteisingiDuomenys::vardas()'],['../class_zmogus.html#a4ca6fc7a913a7d0724206f84ee3ec472',1,'Zmogus::vardas()']]],
   ['vardas_5f_13',['vardas_',['../class_neteisingi_duomenys.html#ab53e97090282061cd5110751f7d5d747',1,'NeteisingiDuomenys::vardas_'],['../class_zmogus.html#a09b290c9be6039ce3a94e1557def9b3a',1,'Zmogus::vardas_']]],
   ['vektorius_14',['VEKTORIUS',['../_studentu_funkcijos_8h.html#ac88b7e791fe6dae26ac8454e878f0218ab3e30876a2de39de25c16c0ece122dd1',1,'StudentuFunkcijos.h']]],
   ['versijos_20releases_15',['Versijos (releases)',['../index.html#autotoc_md45',1,'']]],
