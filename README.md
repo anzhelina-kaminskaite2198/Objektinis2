@@ -13,6 +13,7 @@ darbui su `Studentas`, galutiniai balai skaičiuojami automatiškai pačioje kla
 - **v1.5** – vietoje vienos klasės sukurtos dvi: **abstrakti bazinė klasė `Zmogus`** ir iš jos išvestinė klasė `Studentas`.
   Abstrakčios klasės objekto sukurti negalima; `Studentas` palaiko v1.2 realizuotą trejų (penkių) metodų taisyklę, o programos
   veikimo logika išlieka tokia pati kaip v1.2.
+  - **v2.0** – **Doxygen** dokumentacija (HTML, katalogas `dokumentacija/html`) ir **unit testai** su GoogleTest (`tests/unit_tests.cpp`), integruoti į `CMakeLists.txt`.
 
 
 Galutinio balo formulės:
@@ -28,6 +29,7 @@ Galutinis balas suapvalinamas iki dviejų skaitmenų po kablelio.
 
 ## Turinys
 
+- [Kas naujo v2.0](#kas-naujo-v20)
 - [Kas naujo v1.5](#kas-naujo-v15)
 - [Kas naujo v1.2](#kas-naujo-v12)
 - [Diegimas ir paleidimas](#diegimas-ir-paleidimas)
@@ -52,6 +54,41 @@ Galutinis balas suapvalinamas iki dviejų skaitmenų po kablelio.
   - [Išvados](#išvados)
 - [Versijos (releases)](#versijos-releases)
 
+
+---
+ 
+## Kas naujo v2.0
+
+| Pakeitimas | Aprašymas |
+|---|---|
+| Doxygen dokumentacija | Klasės `Zmogus`, `Studentas`, `NeteisingiDuomenys`, `Laikmatis` ir visi failai aprašyti Doxygen komentarais (`@brief`, `@param`, `@return`). Sugeneruota HTML dokumentacija – `dokumentacija/html/index.html`, konfigūracija – `dokumentacija/Doxyfile`. |
+| Unit testai | 15 testų su **GoogleTest** (`tests/unit_tests.cpp`), testuojama klasė `Studentas`: konstruktoriai, getteriai / setteriai, `Vidurkis()` ir `Mediana()`, penkių metodų taisyklė, `>>` / `<<` operatoriai, priskyrimas sau, polimorfinis naikinimas per `Zmogus*`, `Zmogus` abstraktumas (`static_assert`). |
+| CMake | GoogleTest atsisiunčiamas automatiškai (`FetchContent`), testai paleidžiami per `ctest`; pridėtas `docs` taikinys dokumentacijai generuoti. |
+| Repozitorija | Atnaujintas `.gitignore` (IDE ir build failai nekeliami). |
+
+### Unit testų paleidimas
+
+```
+cmake -S . -B build
+cmake --build build
+cd build
+ctest --output-on-failure      # arba ./unit_tests (Windows: .\\unit_tests.exe)
+```
+
+![Unit testų rezultatas](nuotraukos/unit-testai.png)
+
+Testai buvo naudingi ir praktiškai: pirmoji perkėlimo operatoriaus testo versija per klaidą kvietė kopijavimą (`a = b` vietoje `a = move(b)`) ir nepraėjo – testas iškart parodė, kad kopijavimas ir perkėlimas elgiasi skirtingai.
+
+### Dokumentacijos generavimas
+
+```
+cd dokumentacija
+doxygen Doxyfile                # arba: cmake --build build --target docs
+```
+
+Atidarykite `dokumentacija/html/index.html` naršyklėje.
+
+![Doxygen dokumentacija](nuotraukos/doxygen.png)
 
 ---
  
@@ -85,7 +122,7 @@ Galutinis balas suapvalinamas iki dviejų skaitmenų po kablelio.
 
 ## Diegimas ir paleidimas
 
-**Reikalavimai:** C++17 palaikantis kompiliatorius (`g++`, `clang++` arba MSVC) ir CMake ≥ 3.10.
+**Reikalavimai:** C++17 palaikantis kompiliatorius (`g++`, `clang++` arba MSVC) ir CMake ≥ 3.14 (testams reikia interneto ryšio pirmo kompiliavimo metu – atsisiunčiamas GoogleTest). Dokumentacijai – Doxygen (nebūtina). Testų galima nekompiliuoti: `cmake -S . -B build -DBUILD_TESTS=OFF`.
 C++17 reikalingas dėl `if constexpr` ir `is_same_v`, naudojamų šablonuose.
 
 ### Su CMake (rekomenduojama)
@@ -598,6 +635,8 @@ Visi laikai – sekundėmis, 3 testų vidurkis. Greičiausia strategija kiekvien
 | `v1.0` | `v1.0` | Dalijimo strategijos S1, S2, Mano, Optimizuota; efektyvūs STL algoritmai; `CMakeLists.txt`; pilnas README |
 | `v1.1` | `V1.1` | `struct Studentas` pakeista `class`; `struct` / `class` palyginimas; optimizavimo flag'ų tyrimas |
 | `v1.2` | `v1.2` | Penkių metodų taisyklė ir jos demonstracija, perdengti `>>` / `<<` operatoriai, automatinis galutinių balų skaičiavimas |
+| `v1.5` | `V1.5` | Abstrakti bazinė klasė `Zmogus`, išvestinė klasė `Studentas` |
+| `v2.0` | `V2.0` | Doxygen HTML dokumentacija, GoogleTest unit testai, CMake su testais |
 
 ### v.pradinė
 
@@ -667,3 +706,10 @@ atsitiktinis generavimas (`rand()`), galutinis balas pagal vidurkį ir medianą,
 - Programos veikimo logika (meniu, įvestis, išvestis, strategijos) nepakito.
 **Apribojimai:** po dalijimo pradinis konteineris išvalomas; `RikiotiStudentus` palaiko tik `vector<Studentas>` ir `list<Studentas>`;
 10 mln. įrašų testui reikia kelių GB RAM (ypač S1).
+
+### v2.0
+
+- Visas kodas aprašytas Doxygen komentarais, sugeneruota HTML dokumentacija (`dokumentacija/html`).
+- Realizuota 15 unit testų su GoogleTest klasei `Studentas` (žr. [Kas naujo v2.0](#kas-naujo-v20)).
+- `CMakeLists.txt`: atskira biblioteka `studentas_lib`, `unit_tests` taikinys, `ctest`, `docs` taikinys.
+- Sutvarkytas `.gitignore`, repozitorijoje – tik išeities failai, dokumentacija ir nuotraukos.
