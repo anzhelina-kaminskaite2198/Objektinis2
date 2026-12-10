@@ -1,8 +1,8 @@
 /**
  * @file Studentas.cpp
  * @author Anzhelina
- * @brief 
- * @version 0.1
+ * @brief Klasių Zmogus ir Studentas metodų realizacija.
+ * @version 2.0
  * @date 2026-12-09
  * 
  * @copyright Copyright (c) 2026

@@ -1,8 +1,8 @@
 /**
  * @file main.cpp
  * @author Anzhelina
- * @brief 
- * @version 0.1
+ * @brief Programos meniu ir pagrindinė eiga.
+ * @version 2.0
  * @date 2026-12-09
  * 
  * @copyright Copyright (c) 2026

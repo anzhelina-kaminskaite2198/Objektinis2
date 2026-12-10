@@ -1,3 +1,8 @@
+/**
+ * @file StudentuFunkcijos.h
+ * @brief Studentų įvedimo, skaitymo, dalijimo, rūšiavimo, įrašymo ir testavimo funkcijos.
+ */
+
 #ifndef STUDENTUFUNKCIJOS_H
 #define STUDENTUFUNKCIJOS_H
 

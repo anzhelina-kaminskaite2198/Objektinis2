@@ -1,3 +1,8 @@
+/**
+ * @file Strukturos.h
+ * @brief Pagalbinės klasės: NeteisingiDuomenys ir Laikmatis.
+ */
+
 #ifndef STRUKTUROS_H
 #define STRUKTUROS_H
 
@@ -5,12 +10,12 @@
 #include <vector>
 #include <chrono>
 #include <iostream>
-#include <string>
 #include "Studentas.h"
 using namespace std;
 
 
 
+/// @brief Saugo studento, kurio duomenys faile buvo neteisingi, vardą ir pavardę.
 class NeteisingiDuomenys {
 private:
     string vardas_;
@@ -31,8 +36,10 @@ public:
     void setPavarde(const string& p) { pavarde_ = p; }
 };
 
+/// @brief Paprastas laiko matavimo įrankis (std::chrono).
 struct Laikmatis {
     chrono::high_resolution_clock::time_point pradzia = chrono::high_resolution_clock::now();
+    /// @return Nuo sukūrimo praėjęs laikas sekundėmis.
     double PraejesLaikas() const {
         return chrono::duration<double>(chrono::high_resolution_clock::now() - pradzia).count();
     }

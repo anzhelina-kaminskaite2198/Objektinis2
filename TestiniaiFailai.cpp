@@ -1,3 +1,8 @@
+/**
+ * @file TestiniaiFailai.cpp
+ * @brief Atsitiktinių testinių studentų failų generavimas.
+ */
+
 #include "StudentuFunkcijos.h"
 #include <iostream>
 #include <iomanip>
